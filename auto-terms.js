@@ -1,4 +1,4 @@
-window.AUTO_TERMS_UPDATED = "2026-11-28";
+window.AUTO_TERMS_UPDATED = "2026-12-13";
 window.AUTO_TERMS = [
   {
     "id": "digital-forestillingsevne",
@@ -1360,5 +1360,24 @@ window.AUTO_TERMS = [
     ],
     "nytt": true,
     "d": "En metode der KI-agenter laster ferdigheter i tre stadier (oppdagelse, aktivering, utførelse) for å effektivt håndtere mange ferdigheter med minimal kontekstbelastning."
+  },
+  {
+    "id": "rlaif",
+    "t": "RLAIF",
+    "en": "Reinforcement Learning from AI Feedback",
+    "l": 4,
+    "f": [
+      "ml",
+      "etikk"
+    ],
+    "v": [
+      "generelt"
+    ],
+    "k": [
+      "cai"
+    ],
+    "nytt": true,
+    "d": "En metode for å trene opp KI-modeller ved hjelp av tilbakemeldinger og preferanser generert av en annen KI, heller enn menneskelige tilbakemeldinger.",
+    "e": "Brukes i Constitutional AI for å redusere behovet for manuelt arbeid ved justering av modellers oppførsel."
   }
 ];
